@@ -1,16 +1,30 @@
-## Hi there 👋
+# Trang Le – Cybersecurity Portfolio
 
-<!--
-**Tr6655/Tr6655** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my cybersecurity portfolio.  
+I am a cybersecurity professional with certifications including CompTIA Pentest+ | CySA+ | Security+ | Network+ | A+ | ISC2 Certified in Cybersecurity.
 
-Here are some ideas to get you started:
+This repository contains hands-on labs and projects demonstrating my skills in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Vulnerability scanning
+- Network traffic analysis
+- Incident response
+- Log analysis
+- Security auditing
+
+## Certifications
+- ComTIA Pentest+ 
+- CompTIA CySA+
+- CompTIA Security+
+- CompTIA Network+
+- CompTIA A+
+- ISC2 Certified in Cybersecurity
+
+## Portfolio Projects
+
+1. Vulnerability Scanning Lab
+2. Network Traffic Analysis
+3. Phishing Email Investigation
+4. Security Audit Simulation
+5. Incident Response Scenario
+
+More projects will be added as I continue developing my cybersecurity skills.
